@@ -1,0 +1,1017 @@
+{
+  "testPage": {
+    "heroTitle": {
+      "ru": "Тест уровня английского языка",
+      "en": "English Level Test ",
+      "tj": "Санҷиши сатҳи англисӣ"
+    },
+    "heroSubtitle": {
+      "ru": "Определите свой уровень английского от A1 до C2.",
+      "en": "Determine your English level from A1 to C2.1",
+      "tj": "Сатҳи англисии худро аз A1 то C2 муайян кунед."
+    },
+    "heroDescription": {
+      "ru": "Пройдите тест и узнайте ваш уровень по шкале CEFR.",
+      "en": "Take the test and find your CEFR level.",
+      "tj": "Санҷишро гузаронед ва сатҳи CEFR-и худро донед."
+    },
+    "howItWorksTitle": {
+      "ru": "Как это работает",
+      "en": "How it works",
+      "tj": "Он чӣ гуна кор мекунад"
+    },
+    "levelsTitle": {
+      "ru": "Выберите уровень",
+      "en": "Choose a level",
+      "tj": "Сатҳро интихоб кунед"
+    },
+    "levelsDescription": {
+      "ru": "Выберите конкретный уровень для прохождения или пройдите полный тест, чтобы получить полную оценку.",
+      "en": "Select a specific level to focus on, or take the complete test to get a comprehensive assessment.",
+      "tj": "Як сатҳи муайянро интихоб кунед, ё ҳамаи тестро гузаронед, то баҳодиҳии комил ба даст оред."
+    },
+    "steps": [
+      {
+        "id": "step1",
+        "text": {
+          "ru": "Выберите уровень или пройдите полный тест.",
+          "en": "Select a level or take the full test",
+          "tj": "Сатҳро интихоб кунед ё санҷиши пурра гузаронед"
+        }
+      },
+      {
+        "id": "step2",
+        "text": {
+          "ru": "Ответьте на вопросы по грамматике и лексике.",
+          "en": "Answer grammar and vocabulary questions.",
+          "tj": "Ба саволҳои грамматика ва луғавӣ ҷавоб диҳед."
+        }
+      },
+      {
+        "id": "step3",
+        "text": {
+          "ru": "Получите детальный анализ ваших знаний",
+          "en": "Get a detailed analysis of your knowledge",
+          "tj": "Таҳлили муфассали донишҳои худро гиред"
+        }
+      }
+    ],
+    "levels": [
+      {
+        "id": "A1",
+        "name": {
+          "ru": "A1 - Начальный",
+          "en": "A1 - Beginner",
+          "tj": "A1 - Оғозкунанда"
+        },
+        "description": {
+          "ru": "Базовые фразы и выражения",
+          "en": "Basic phrases and expressions",
+          "tj": "Ифодаву ибораҳои асосӣ"
+        }
+      },
+      {
+        "id": "A2",
+        "name": {
+          "ru": "A2 - Элементарный",
+          "en": "A2 - Elementary",
+          "tj": "A2 - Содда"
+        },
+        "description": {
+          "ru": "Простые темы повседневной жизни",
+          "en": "Simple everyday topics",
+          "tj": "Мавзӯъҳои оддии рӯзмарра"
+        }
+      },
+      {
+        "id": "B1",
+        "name": {
+          "ru": "B1 - Средний",
+          "en": "B1 - Intermediate",
+          "tj": "B1 - Миёна"
+        },
+        "description": {
+          "ru": "Знакомые темы и интересы",
+          "en": "Familiar matters and interests",
+          "tj": "Мавзӯъҳои ошно ва шавқҳо"
+        }
+      },
+      {
+        "id": "B2",
+        "name": {
+          "ru": "B2 - Выше среднего",
+          "en": "B2 - Upper Intermediate",
+          "tj": "B2 - Баландтар аз миёна"
+        },
+        "description": {
+          "ru": "Сложные тексты и абстрактные темы",
+          "en": "Complex text and abstract topics",
+          "tj": "Матнҳои мураккаб ва мавзӯъҳои абстрактӣ"
+        }
+      },
+      {
+        "id": "C1",
+        "name": {
+          "ru": "C1 - Продвинутый",
+          "en": "C1 - Advanced",
+          "tj": "C1 - Пешрафта"
+        },
+        "description": {
+          "ru": "Широкий спектр сложных текстов",
+          "en": "Wide range of demanding texts",
+          "tj": "Миқёси васеи матнҳои талаботӣ"
+        }
+      },
+      {
+        "id": "C2",
+        "name": {
+          "ru": "C2 - Владение в совершенстве",
+          "en": "C2 - Mastery",
+          "tj": "C2 - Мастерӣ"
+        },
+        "description": {
+          "ru": "Понимание почти всего услышанного или прочитанного",
+          "en": "Nearly everything heard or read",
+          "tj": "Наздики ҳама чиз шунида ё хонда шудааст"
+        }
+      }
+    ]
+  },
+  "teachersPage": {
+    "englishLanguage": {
+      "ru": "Репетиторы по английскому языку",
+      "en": "English language tutors",
+      "tj": "Маълимони забони англисӣ"
+    },
+    "online": {
+      "ru": "Каталог проверенных репетиторов английского и онлайн платформа для лучшего образовательного опыта",
+      "en": "A catalog of verified English tutors and an online platform for the best educational experience",
+      "tj": "Феҳристи омӯзгорони боэътимоди забони англисӣ ва платформаи онлайн барои таҷрибаи беҳтари таълимӣ"
+    },
+    "from990": {
+      "ru": "От 990 ₽ за урок",
+      "en": "From 990 ₽ per lesson",
+      "tj": "Аз 990 ₽ барои дарс"
+    },
+    "weMonitor": {
+      "ru": "Следим за прогрессом и делаем учёбу увлекательной",
+      "en": "We track progress and make learning engaging",
+      "tj": "Мо пешрафтро назорат мекунем ва таълимро ҷолиб месозем"
+    },
+    "changeGoals": {
+      "ru": "Изменятся цели — поменяем репетитора в любой момент",
+      "en": "Goals change — we can switch your tutor anytime",
+      "tj": "Агар ҳадафҳо тағйир ёбанд — мо омӯзгорро ҳар вақт иваз мекунем"
+    },
+    "selectTutor": {
+      "ru": "Подобрать репетитора",
+      "en": "Find a tutor",
+      "tj": "Интихоби омӯзгор"
+    },
+    "teachersData": [
+      {
+        "id": 1,
+        "imageUrl": "/images/foto2.webp",
+        "name": {
+          "ru": "Галина",
+          "en": "Galina",
+          "tj": "Галина"
+        },
+        "experience": 17,
+        "description": {
+          "ru": "Опытный преподаватель английского языка с более чем 10-летним стажем. Специализируется на подготовке к экзаменам и развитию разговорных навыков.",
+          "en": "An experienced English teacher with over 10 years of experience. Specializes in exam preparation and developing conversational skills.",
+          "tj": "Омӯзгори бо таҷрибаи забони англисӣ бо зиёда аз 10 соли таҷриба. Дар омодагӣ ба имтиҳонҳо ва рушди малакаҳои гуфтугӯ тахассус дорад."
+        },
+        "video": "https://youtu.be/qPkZ2fFpBKY"
+      },
+      {
+        "id": 2,
+        "imageUrl": "/images/foto1.webp",
+        "name": "Анна",
+        "experience": 5,
+        "description": {
+          "ru": "Преподаю английский с удовольствием и делаю уроки увлекательными.",
+          "en": "I teach English with pleasure and make lessons engaging.",
+          "tj": "Ман бо хушнудӣ забони англисиро таълим медиҳам ва дарсҳоро ҷолиб месозам."
+        }
+      }
+    ]
+  },
+  "homePage": {
+    "swipper": [
+      {
+        "id": 1,
+        "name": {
+          "ru": "Английский язык",
+          "en": "English Language",
+          "tj": "Забони англисӣ"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper1"
+      },
+      {
+        "id": 2,
+        "name": {
+          "ru": "Английский язык",
+          "en": "English Language",
+          "tj": "Забони англисӣ"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper2"
+      },
+      {
+        "id": 3,
+        "name": {
+          "ru": "Английский язык",
+          "en": "English Language",
+          "tj": "Забони англисӣ"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper3"
+      },
+      {
+        "id": 4,
+        "name": {
+          "ru": "Английский язык",
+          "en": "English Language",
+          "tj": "Забони англисӣ"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper4"
+      },
+      {
+        "id": 5,
+        "name": {
+          "ru": "Другые курсы",
+          "en": "Other courses",
+          "tj": "Курсхои дигар"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper5"
+      },
+      {
+        "id": 6,
+        "name": {
+          "ru": "Английский язык",
+          "en": "English Language",
+          "tj": "Забони англисӣ"
+        },
+        "title": {
+          "ru": "И построй уверенное будущее вместе с нами.",
+          "en": "Build a confident future with us.",
+          "tj": "Бо мо ояндаи боэътимод соз"
+        },
+        "bgClass": "swiper6"
+      }
+    ],
+    "features": [
+      {
+        "id": 1,
+        "name": {
+          "ru": "Профессиональные преподаватели",
+          "en": "Professional Teachers",
+          "tj": "Омӯзгорони касбӣ"
+        },
+        "description": {
+          "ru": "Наши учителя имеют международные сертификаты (IELTS, TESOL) и многолетний опыт преподавания",
+          "en": "Our teachers have international certificates (IELTS, TESOL) and years of teaching experience",
+          "tj": "Омӯзгорони мо дорои сертификатҳои байналмилалӣ (IELTS, TESOL) ва таҷрибаи чандинсола мебошанд"
+        },
+        "image": "/imagesVacancy/head.webp"
+      },
+      {
+        "id": 2,
+        "name": {
+          "ru": "Современные методики обучения",
+          "en": "Modern Teaching Methods",
+          "tj": "Усулҳои муосири омӯзиш"
+        },
+        "description": {
+          "ru": "Интерактивные уроки, разговорная практика, аудио и видео материалы помогут заговорить на английском быстрее",
+          "en": "Interactive lessons, speaking practice, audio and video materials will help you speak English faster",
+          "tj": "Дарсҳои интерактивӣ, машқҳои гуфтугӯӣ, маводҳои аудио ва видео ба шумо кӯмак мерасонанд, ки зудтар англисӣ гап занед"
+        },
+        "image": "/imagesVacancy/style.webp"
+      },
+      {
+        "id": 3,
+        "name": {
+          "ru": "Интенсивные занятия",
+          "en": "Intensive Classes",
+          "tj": "Дарсҳои интенсиви"
+        },
+        "description": {
+          "ru": "6 уроков в неделю. Разговорная практика каждый день. Поддержка преподавателя 24/7.",
+          "en": "6 lessons per week. Daily speaking practice. 24/7 teacher support.",
+          "tj": "6 дарс дар ҳафта. Машқҳои гуфтугӯӣ ҳар рӯз. Дастгирии омӯзгор 24/7."
+        },
+        "image": "/imagesVacancy/stylee24.webp"
+      }
+    ],
+    "whyUs": [
+      {
+        "id": 1,
+        "icon": "Languages",
+        "name": {
+          "ru": "Обучение ведется на английском, русском и таджикском языках.",
+          "en": "Lessons are conducted in English, Russian, and Tajik.",
+          "tj": "Дарсҳо ба забони англисӣ, русӣ ва тоҷикӣ гузаронида мешаванд."
+        }
+      },
+      {
+        "id": 2,
+        "icon": "MessageCircleMore",
+        "name": {
+          "ru": "Вы научитесь свободно общаться в путешествиях, работе и учёбе ",
+          "en": "You will learn to communicate freely while traveling, working, and studying ",
+          "tj": "Шумо дар сафар, кор ва таҳсил озодона муошират карданро меомӯзед "
+        }
+      },
+      {
+        "id": 3,
+        "icon": "GraduationCap",
+        "name": {
+          "ru": "Наши преподаватели имеют международные сертификаты (IELTS, TESOL)",
+          "en": "Our teachers have international certificates (IELTS, TESOL)",
+          "tj": "Омӯзгорони мо дорои сертификатҳои байналмилалӣ (IELTS, TESOL) мебошанд"
+        }
+      },
+      {
+        "id": 4,
+        "icon": "ChartNoAxesCombined",
+        "name": {
+          "ru": "Вы увидите прогресс уже через 1 месяц. Тестирование знаний и практика каждую неделю",
+          "en": "You will see progress in just 1 month. Weekly knowledge testing and practice",
+          "tj": "Шумо дар 1 моҳ пешрафт мебинед. Ҳар ҳафта санҷиш ва машқ"
+        }
+      },
+      {
+        "id": 5,
+        "icon": "Globe",
+        "name": {
+          "ru": "Мы обучаем по международным стандартам. Подготовка к экзаменам IELTS, TOEFL, CEFR",
+          "en": "We teach according to international standards. Preparation for IELTS, TOEFL, CEFR",
+          "tj": "Мо бо стандартҳои байналмилалӣ таълим медиҳем. Тайёрӣ ба IELTS, TOEFL, CEFR"
+        }
+      },
+      {
+        "id": 6,
+        "icon": "SplinePointer",
+        "name": {
+          "ru": "Английский откроет вам новые возможности. Учёба за границей, и новые знакомства",
+          "en": "English will open new opportunities. Study abroad and new connections",
+          "tj": "Англисӣ имкониятҳои нав медиҳад. Таҳсил дар хориҷа ва дӯстиҳои нав"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "id": 1,
+        "number": "5",
+        "title": {
+          "ru": "Лет опыт преподавания",
+          "en": "Year Teaching experience",
+          "tj": "Сол Таҷрибаи таълим"
+        },
+        "image": "/imagesVacancy/book.svg"
+      },
+      {
+        "id": 2,
+        "number": "2,000",
+        "title": {
+          "ru": "Количество выпускников",
+          "en": "Number of graduates",
+          "tj": "Шумораи хатмкунандагон"
+        },
+        "image": "/imagesVacancy/head.svg"
+      },
+      {
+        "id": 3,
+        "number": "77%",
+        "title": {
+          "ru": "Трудоустроены в компаниях",
+          "en": "Employed in companies",
+          "tj": "Дар ширкатҳо кор мекунанд"
+        },
+        "image": "/imagesVacancy/like.svg"
+      },
+      {
+        "id": 4,
+        "number": "98%",
+        "title": {
+          "ru": "Готовы рекомендовать нас",
+          "en": "Ready to recommend us",
+          "tj": "Омодаанд моро тавсия диҳанд"
+        },
+        "image": "/imagesVacancy/bag.svg"
+      }
+    ],
+    "partners": [
+      {
+        "id": 1,
+        "image": "/imagesVacancy/sz-200-x-200_orig-removebg-preview.png"
+      },
+      {
+        "id": 2,
+        "image": "/imagesVacancy/images__2_-removebg-preview (2).png"
+      },
+      {
+        "id": 3,
+        "image": "/imagesVacancy/604-6043036_american-councils-for-international-education-logo-american-councils-removebg-preview.png"
+      },
+      {
+        "id": 3,
+        "image": "/imagesVacancy/alif.webp"
+      },
+      {
+        "id": 4,
+        "image": "/imagesVacancy/images__1_-removebg-preview__3_-removebg-preview.png"
+      },
+      {
+        "id": 6,
+        "image": "/imagesVacancy/604-6043036_american-councils-for-international-education-logo-american-councils-removebg-preview.png"
+      },
+      {
+        "id": 7,
+        "image": "/imagesVacancy/15d60b06-466d-484b-922d-cc92ede7ed22_removalai_preview.png"
+      },
+      {
+        "id": 8,
+        "image": "/imagesVacancy/5e3065ca-6ee8-4b32-82fa-bfe5f254ea76_removalai_preview.png"
+      }
+    ],
+    "testimonials": [
+      {
+        "id": 1,
+        "name": {
+          "ru": "Алишер Насимов",
+          "en": "Alisher Nasimov",
+          "tj": "Алишер Насимов"
+        },
+        "age": "25",
+        "review": {
+          "ru": "Отличный учебный центр! Преподаватели очень профессиональные и внимательные. За 6 месяцев мой английский улучшился с начального до среднего уровня.",
+          "en": "Excellent educational center! Teachers are very professional and attentive. In 6 months my English improved from beginner to intermediate level.",
+          "tj": "Маркази таҳсилии аъло! Омӯзгорон хеле касбӣ ва диққатманд ҳастанд. Дар 6 моҳ забони англисии ман аз сатҳи оғозӣ то миёнаравӣ беҳтар шуд."
+        },
+        "image": ""
+      },
+      {
+        "id": 2,
+        "name": {
+          "ru": "Мария Иванова",
+          "en": "Maria Ivanova",
+          "tj": "Мария Иванова"
+        },
+        "age": "22",
+        "review": {
+          "ru": "Очень довольна обучением. Атмосфера дружелюбная, материалы современные. Особенно понравились разговорные клубы с носителями языка.",
+          "en": "Very satisfied with the training. The atmosphere is friendly, the materials are modern. I especially liked the speaking clubs with native speakers.",
+          "tj": "Аз таҳсил хеле хурсандям. Фазо дӯстона, маводҳо муосир. Бештар аз ҳама клубҳои суҳбат бо забони модарӣ маъқул шуд."
+        },
+        "image": ""
+      },
+      {
+        "id": 3,
+        "name": {
+          "ru": "Алишер Насимов",
+          "en": "Alisher Nasimov",
+          "tj": "Алишер Насимов"
+        },
+        "age": "25",
+        "review": {
+          "ru": "Отличный учебный центр! Преподаватели очень профессиональные и внимательные. За 6 месяцев мой английский улучшился с начального до среднего уровня.",
+          "en": "Excellent educational center! Teachers are very professional and attentive. In 6 months my English improved from beginner to intermediate level.",
+          "tj": "Маркази таҳсилии аъло! Омӯзгорон хеле касбӣ ва диққатманд ҳастанд. Дар 6 моҳ забони англисии ман аз сатҳи оғозӣ то миёнаравӣ беҳтар шуд."
+        },
+        "image": ""
+      },
+      {
+        "id": 4,
+        "name": {
+          "ru": "Мария Иванова",
+          "en": "Maria Ivanova",
+          "tj": "Мария Иванова"
+        },
+        "age": "22",
+        "review": {
+          "ru": "Очень довольна обучением. Атмосфера дружелюбная, материалы современные. Особенно понравились разговорные клубы с носителями языка.",
+          "en": "Very satisfied with the training. The atmosphere is friendly, the materials are modern. I especially liked the speaking clubs with native speakers.",
+          "tj": "Аз таҳсил хеле хурсандям. Фазо дӯстона, маводҳо муосир. Бештар аз ҳама клубҳои суҳбат бо забони модарӣ маъқул шуд."
+        },
+        "image": ""
+      }
+    ],
+    "gallery": [
+      {
+        "id": 1,
+        "image": "/imagesVacancy/aplus1.webp"
+      },
+      {
+        "id": 2,
+        "image": "/imagesVacancy/aplus2.webp"
+      },
+      {
+        "id": 3,
+        "image": "/imagesVacancy/aplus3.webp"
+      },
+      {
+        "id": 4,
+        "image": "/imagesVacancy/aplus4.webp"
+      },
+      {
+        "id": 5,
+        "image": "/imagesVacancy/aplus5.webp"
+      },
+      {
+        "id": 6,
+        "image": "/imagesVacancy/aplus6.webp"
+      },
+      {
+        "id": 7,
+        "image": "/imagesVacancy/aplus7.webp"
+      },
+      {
+        "id": 8,
+        "image": "/imagesVacancy/aplus8.webp"
+      },
+      {
+        "id": 9,
+        "image": "/imagesVacancy/aplus9.webp"
+      }
+    ],
+    "courses": [
+      {
+        "id": 2,
+        "image": "/imagesVacancy/1366-2.webp",
+        "title": {
+          "ru": "Дети от 8 до 10 лет уровень Let's go",
+          "en": "Children from 8 to 10 years Let's go level",
+          "tj": "Курси Let's go барои кӯдакони аз 8 то 10 сола"
+        },
+        "description": {
+          "ru": "Let's go/Round up курс английского языка. Подготовка ребенка к изучению английского языка. Чтение и письмо, базовый разговорный",
+          "en": "Let's go/Round up English course. Preparing children for learning English. Reading and writing, basic conversation",
+          "tj": "Курси забони англисӣ Let's go/Round up. Омода кардани кӯдак барои омӯзиши забони англисӣ. Хондан ва навиштан, асосҳои гуфтугӯ"
+        }
+      },
+      {
+        "id": 3,
+        "image": "/imagesVacancy/1366-3.webp",
+        "title": {
+          "ru": "Стандартные курсы - New American Headway",
+          "en": "Standard courses - New American Headway",
+          "tj": "Курсҳои стандартӣ - New American Headway"
+        },
+        "description": {
+          "ru": "Углубленное изучения языка. Каждый курс длиться 60 академических часов (5 месяцев)",
+          "en": "In-depth language learning. Each course lasts 60 academic hours (5 months)",
+          "tj": "Омӯзиши чуқури забон. Ҳар курс 60 соати академӣ (5 моҳ) давом мекунад"
+        }
+      },
+      {
+        "id": 4,
+        "image": "/imagesVacancy/1366-4.webp",
+        "title": {
+          "ru": "Курсы TOEFL/IELTS",
+          "en": "TOEFL/IELTS courses",
+          "tj": "Курсҳои TOEFL/IELTS"
+        },
+        "description": {
+          "ru": "Интенсивный и полуинтенсивный курс/подготовка для сдачи международных экзаменов",
+          "en": "Intensive and semi-intensive course/preparation for international exams",
+          "tj": "Курси интенсивӣ ва ним-интенсивӣ/тайёрӣ барои супоридани имтиҳонҳои байналмилалӣ"
+        }
+      },
+      {
+        "id": 5,
+        "image": "/imagesVacancy/1366-5.webp",
+        "title": {
+          "ru": "VIP и Индивидуальные занятия",
+          "en": "VIP and Individual lessons",
+          "tj": "Дарсҳои VIP ва Индивидуалӣ"
+        },
+        "description": {
+          "ru": "Для тех, кто хочет быстро и эффективно изучить язык",
+          "en": "For those who want to learn the language quickly and effectively",
+          "tj": "Барои касоне, ки мехоҳанд забонро зуд ва самаранок омӯзанд"
+        }
+      },
+      {
+        "id": 6,
+        "image": "/imagesVacancy/1366-6.webp",
+        "title": {
+          "ru": "Персонализированные курсы",
+          "en": "Personalized courses",
+          "tj": "Курсҳои фардӣ"
+        },
+        "description": {
+          "ru": "Английский для бизнеса, медицины, экономики и финансов и т.д",
+          "en": "English for business, medicine, economics and finance, etc.",
+          "tj": "Забони англисӣ барои тиҷорат, тиб, иқтисод ва молия ва ғайра"
+        }
+      },
+      {
+        "id": 1,
+        "image": "/imagesVacancy/1366-1.webp",
+        "title": {
+          "ru": "Курсы русского языка ",
+          "en": "Russian Language Course ",
+          "tj": "Курси забони русӣ дар "
+        },
+        "description": {
+          "ru": "Курсы русского языка с гарантией 100%\nГарантируем результат или вернем деньги",
+          "en": "Russian language course with a 100% guarantee\nWe guarantee results or refund your money",
+          "tj": "Курси забони русӣ бо кафолати 100%\nМо натиҷаро кафолат медиҳем ё пулатонро бармегардонем"
+        }
+      }
+    ],
+
+    "courseHeader": [
+      {
+        "id": 1,
+        "title": {
+          "ru": "Программы для любых целей с гарантией результата",
+          "en": "Programs for any goals with guaranteed results",
+          "tj": "Барномаҳо барои ҳама мақсадҳо бо кафолати натиҷа"
+        },
+        "description": {
+          "ru": "Занимайтесь один на один с опытным преподавателем и практикуйте английский 24/7",
+          "en": "Study one-on-one with an experienced teacher and practice English 24/7",
+          "tj": "Як ба як бо омӯзгори ботаҷриба машғул шавед ва англисиро 24/7 машқ кунед"
+        }
+      }
+    ],
+    "otzivi": [
+      {
+        "id": 2,
+        "name": {
+          "ru": "Amin Aminov",
+          "en": "Amin Aminov",
+          "tj": "Амин Аминов"
+        },
+        "description": {
+          "ru": "I've studied here for almost 1 year and I can tell you that it's really good place to discover and learn more. I do recommend this place if you are looking forward to learning more about English or any other language",
+          "en": "I've studied here for almost 1 year and I can tell you that it's really good place to discover and learn more. I do recommend this place if you are looking forward to learning more about English or any other language",
+          "tj": "Ман дар ин ҷо тақрибан 1 сол таҳсил кардаам ва метавонам ба шумо бигӯям, ки ин ҷо ҷои хеле хуб барои кашф кардан ва бештар омӯзидан аст. Ман ин ҷоро тавсия медиҳам, агар шумо мехоҳед дар бораи забони англисӣ ё ягон забони дигар бештар биомӯзед"
+        },
+        "image": "/imagesVacancy/1366-1.webp",
+        "stars": 5
+      }
+    ],
+    "infoSwiper": [
+      {
+        "id": 1,
+        "title": {
+          "ru": "Разговорные клубы и практические занятия",
+          "en": "Speaking Clubs and Practical Classes",
+          "tj": "Клубҳои суҳбат ва дарсҳои амалӣ"
+        },
+        "description": {
+          "ru": "Посещайте еженедельные speaking club и практические уроки от A Plus, чтобы улучшить свой английский и применять его в реальных ситуациях.",
+          "en": "Attend weekly speaking clubs and practical lessons from A Plus to improve your English and use it in real situations.",
+          "tj": "Дар клубҳои ҳафтаинаи суҳбат ва дарсҳои амалии A Plus иштирок кунед, то забони англисиатонро беҳтар кунед ва онро дар вазъиятҳои воқеӣ истифода баред."
+        },
+        "backgroundImage": "/imagesVacancy/photo_2025-09-25_20-56-07.jpg"
+      },
+      {
+        "id": 2,
+        "title": {
+          "ru": "Овладей английским языком вместе с нами!",
+          "en": "Master English with Us!",
+          "tj": "Забони англисиро бо мо омӯзед!"
+        },
+        "description": {
+          "ru": "Сегодня знание английского — ключ к успешной карьере и образованию. Это язык международного общения, науки, технологий и бизнеса. Владение английским открывает двери к новым возможностям, работе в международных компаниях и путешествиям без границ.",
+          "en": "Today, knowledge of English is the key to a successful career and education. It is the language of international communication, science, technology, and business. Knowing English opens doors to new opportunities, work in international companies, and travel without borders.",
+          "tj": "Имрӯз дониши забони англисӣ калиди касб ва таҳсили муваффақ аст. Ин забони муоширати байналмилалӣ, илм, технология ва тиҷорат аст. Омӯзиши забони англисӣ дари имкониятҳои нав, кор дар ширкатҳои байналмилалӣ ва сафарҳои беҳадро кушода мекунад."
+        },
+        "backgroundImage": "/imagesVacancy/photo_2025-09-25_20-56-23.jpg"
+      },
+      {
+        "id": 3,
+        "title": {
+          "ru": "Выучи английский язык всего за 1 год!",
+          "en": "Learn English in Just 1 Year!",
+          "tj": "Забони англисиро танҳо дар 1 сол омӯзед!"
+        },
+        "description": {
+          "ru": "Освойте разговорный и профессиональный английский в A Plus от 4 месяцев до 1 года и откройте для себя безграничные возможности для учёбы, карьеры и путешествий.",
+          "en": "Master conversational and professional English at A Plus from 4 months to 1 year and discover limitless opportunities for study, career, and travel.",
+          "tj": "Забони англисии гуфтугӯӣ ва касбиро дар A Plus аз 4 моҳ то 1 сол омӯзед ва имкониятҳои бепоёни таҳсил, касб ва сафарро кашф кунед."
+        },
+        "backgroundImage": "/imagesVacancy/photo_2025-09-25_20-56-26.jpg"
+      }
+    ]
+  },
+  "answers": {
+    "a1": [],
+    "a2": [],
+    "b1": [0, 0, 2],
+    "b2": [0],
+    "c1": [0, 2],
+    "c2": [0, 3, 3],
+    "full": [0, 0, 0, 3, 3, 2, 2, 3, 3, 3, 3, 3]
+  },
+  "coursesPage": [
+    {
+      "id": "1",
+      "title": {
+        "ru": "Английский",
+        "en": "English",
+        "tj": "Инглисӣ"
+      },
+      "description": {
+        "ru": "Описание курса",
+        "en": "Course description",
+        "tj": "Тавсифи курс"
+      },
+      "duration": {
+        "ru": "3 месяца",
+        "en": "3 months",
+        "tj": "3 моҳ"
+      },
+      "weeklySchedule": "4 дня в неделю, 3 раза по 1.5 часа",
+      "sessionInfo": "1 занятие (30 мин) с академическим наставником",
+      "extra": "По желанию можно записаться на клабы",
+      "price": "2500 TJS"
+    },
+    {
+      "id": "8334",
+      "title": {
+        "ru": "russian",
+        "en": "russianets",
+        "tj": "vau rasiya"
+      },
+      "description": {
+        "ru": "lkejfhrk",
+        "en": "fl3j4",
+        "tj": "gljr45"
+      },
+      "duration": {
+        "ru": "kfljrng 4etlkjbgjlet4bjl",
+        "en": "ljg54k",
+        "tj": "ljg 45r"
+      },
+      "weeklySchedule": "kflj34kmm  bt4 k4",
+      "sessionInfo": "fklkh3rn mtkn4 k",
+      "extra": "fklj34",
+      "price": "120 TJS"
+    },
+    {
+      "id": "3",
+      "title": {
+        "ru": "Английский",
+        "en": "English",
+        "tj": "Инглисӣ"
+      },
+      "description": {
+        "ru": "Описание курса",
+        "en": "Course description",
+        "tj": "Тавсифи курс"
+      },
+      "duration": {
+        "ru": "3 месяца",
+        "en": "3 months",
+        "tj": "3 моҳ"
+      },
+      "weeklySchedule": "4 дня в неделю, 3 раза по 1.5 часа",
+      "sessionInfo": "1 занятие (30 мин) с академическим наставником",
+      "extra": "По желанию можно записаться на клабы",
+      "price": "2500 TJS"
+    },
+    {
+      "id": "8335",
+      "title": {
+        "ru": "russian",
+        "en": "russianets",
+        "tj": "vau rasiya"
+      },
+      "description": {
+        "ru": "lkejfhrk",
+        "en": "fl3j4",
+        "tj": "gljr45"
+      },
+      "duration": {
+        "ru": "kfljrng 4etlkjbgjlet4bjl",
+        "en": "ljg54k",
+        "tj": "ljg 45r"
+      },
+      "weeklySchedule": "kflj34kmm  bt4 k4",
+      "sessionInfo": "fklkh3rn mtkn4 k",
+      "extra": "fklj34",
+      "price": "120 TJS"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "1",
+      "name": "A+ Academy ",
+      "title": "Душанбе, Таджикистан",
+      "address": "Душанбе, улица Рахими, 12",
+      "phone": "+992 982 300 300",
+      "email": "aplus.hr@outlook.com",
+      "iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2955.122502045906!2d68.77387947694283!3d38.5597724717776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b54f7e58a2b3af%3A0x2a3fbe92b52c85ad!2z0JTQvtC80LDRgNGF0L3QsNC70YzRgdC60LjQuSDQkNC90YLQtdC60YHQutCw0Y8!5e0!3m2!1sru!2s!4v1724792469876!5m2!1sru!2s",
+      "hours": "Пн-Пт: 9:00-18:00, Сб: 10:00-16:00"
+    },
+    {
+      "id": "2",
+      "name": "A+ Центр",
+      "title": "Учебный Центр A+",
+      "address": "Душанбе, улица Рахими, 12",
+      "phone": "+992 07 310 03 00",
+      "email": "aplus.hr@outlook.com",
+      "iframe": "https://yandex.tj/map-widget/v1/?ll=68.754339%2C38.512102&z=18",
+      "hours": "Пн-Пт: 8:00-20:00, Сб-Вс: 9:00-17:00"
+    },
+    {
+      "id": "3",
+      "name": "A+ Водонасос",
+      "title": "A+ в Водонасосе",
+      "address": "Душанбе, Водонасос",
+      "phone": "+992 982 300 330",
+      "email": "aplus.educ1@gmail.com",
+      "iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2955.3!2d68.81!3d38.57!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b54fXXXXXXX!2sA+%20Vodanasos!5e0!3m2!1sru!2s!4v1724792469876!5m2!1sru!2s",
+      "hours": "Пн-Пт: 9:00-19:00, Сб: 10:00-15:00"
+    }
+  ],
+  "faqsPage": [
+    {
+      "question": {
+        "ru": "Как начать обучение на платформе?",
+        "en": "How to start learning on the platform?",
+        "tj": "Чӣ тавр дар платформа омӯзишро оғоз кардан мумкин аст?"
+      },
+      "answer": {
+        "ru": "Для начала обучения необходимо зарегистрироваться на платформе, выбрать интересующий курс и оформить подписку. После этого вы получите доступ ко всем материалам курса.",
+        "en": "To start learning, you need to register on the platform, choose a course, and subscribe. After that, you'll get access to all course materials.",
+        "tj": "Барои оғоз кардани омӯзиш, шумо бояд дар платформа сабти ном кунед, курси дилхоҳро интихоб намуда, обуна шавед. Пас аз ин, шумо ба ҳамаи маводҳои курс дастрасӣ хоҳед дошт."
+      },
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "question": {
+        "ru": "Нужен ли опыт для прохождения курсов?",
+        "en": "Do I need experience to take the courses?",
+        "tj": "Барои гузаштан аз курсҳо таҷриба лозим аст?"
+      },
+      "answer": {
+        "ru": "У нас есть курсы как для начинающих, так и для продвинутых пользователей. В описании каждого курса указан требуемый уровень подготовки.",
+        "en": "We have courses for beginners and advanced learners. The required level is specified in each course description.",
+        "tj": "Мо курсҳо барои шурӯъкунандагон ва барои донишҷӯёни пешрафта дорем. Дар тавсифи ҳар як курс сатҳи лозимии дониш нишон дода шудааст."
+      }
+    },
+    {
+      "id": "3",
+      "question": {
+        "ru": "Какой формат обучения?",
+        "en": "What is the format of learning?",
+        "tj": "Формати омӯзиш чӣ гуна аст?"
+      },
+      "answer": {
+        "ru": "Обучение проходит полностью онлайн в удобном для вас темпе. Вы получаете доступ к видеоурокам, практическим заданиям и дополнительным материалам.",
+        "en": "Learning is fully online at your own pace. You get access to video lessons, practical tasks, and additional materials.",
+        "tj": "Омӯзиш пурра онлайн аст ва шумо метавонед бо суръати дилхоҳ пеш равед. Ба дарсҳои видеоӣ, супоришҳои амалӣ ва маводҳои иловагӣ дастрасӣ доред."
+      }
+    },
+    {
+      "id": "4",
+      "question": {
+        "ru": "Какие способы оплаты доступны?",
+        "en": "What payment methods are available?",
+        "tj": "Кадом усулҳои пардохт дастрасанд?"
+      },
+      "answer": {
+        "ru": "Мы принимаем оплату банковскими картами, электронными кошельками и банковскими переводами.",
+        "en": "We accept payments via bank cards, e-wallets, and bank transfers.",
+        "tj": "Мо пардохтҳоро тавассути кортҳои бонкӣ, ҳамёнҳои электронӣ ва интиқолҳои бонкӣ қабул мекунем."
+      }
+    },
+    {
+      "id": "5",
+      "question": {
+        "ru": "Можно ли отменить подписку?",
+        "en": "Can I cancel my subscription?",
+        "tj": "Оё ман метавонам обунаамро бекор кунам?"
+      },
+      "answer": {
+        "ru": "Да, вы можете отменить подписку в любое время в личном кабинете. Доступ к курсам сохранится до конца оплаченного периода.",
+        "en": "Yes, you can cancel your subscription anytime in your account. You’ll keep access until the end of the paid period.",
+        "tj": "Бале, шумо метавонед обунаи худро дар вақти дилхоҳ тавассути ҳисоби шахсӣ бекор кунед. Дастрасӣ то охири давраи пардохтшуда нигоҳ дошта мешавад."
+      }
+    },
+    {
+      "id": "6",
+      "question": {
+        "ru": "Есть ли пробный период?",
+        "en": "Is there a trial period?",
+        "tj": "Оё давраи озмоишӣ мавҷуд аст?"
+      },
+      "answer": {
+        "ru": "Для некоторых курсов доступен бесплатный пробный период на 7 дней. Информация об этом указана на странице курса.",
+        "en": "Some courses have a free 7-day trial period. This information is available on the course page.",
+        "tj": "Барои баъзе курсҳо давраи озмоишии 7-рӯза мавҷуд аст. Ин маълумот дар саҳифаи курс нишон дода шудааст."
+      }
+    },
+    {
+      "id": "7",
+      "question": {
+        "ru": "Сколько времени занимает прохождение курса?",
+        "en": "How long does it take to complete a course?",
+        "tj": "Гузаронидани курс чӣ қадар вақт мегирад?"
+      },
+      "answer": {
+        "ru": "Длительность курсов варьируется от 2 до 6 месяцев в зависимости от программы. Вы можете учиться в своём темпе.",
+        "en": "The duration varies from 2 to 6 months depending on the program. You can learn at your own pace.",
+        "tj": "Муддати курсҳо вобаста ба барнома аз 2 то 6 моҳ аст. Шумо метавонед бо суръати худ омӯзед."
+      }
+    },
+    {
+      "id": "8",
+      "question": {
+        "ru": "Выдаётся ли сертификат после завершения курса?",
+        "en": "Do I get a certificate after completing the course?",
+        "tj": "Оё пас аз анҷоми курс сертификат дода мешавад?"
+      },
+      "answer": {
+        "ru": "Да, после успешного завершения курса и прохождения итогового тестирования вы получаете сертификат.",
+        "en": "Yes, after successfully completing the course and final test, you’ll receive a certificate.",
+        "tj": "Бале, пас аз анҷоми муваффақонаи курс ва супоридани санҷиши ниҳоӣ шумо сертификат мегиред."
+      }
+    },
+    {
+      "id": "9",
+      "question": {
+        "ru": "Могу ли я задавать вопросы преподавателю?",
+        "en": "Can I ask the teacher questions?",
+        "tj": "Оё ман метавонам ба муаллим савол диҳам?"
+      },
+      "answer": {
+        "ru": "Конечно! В каждом курсе есть возможность задать вопросы преподавателю через специальную форму или в комментариях к урокам.",
+        "en": "Of course! Each course lets you ask the teacher questions through a special form or lesson comments.",
+        "tj": "Албатта! Дар ҳар курс шумо метавонед тавассути шакли махсус ё дар шарҳҳои дарс ба муаллим савол диҳед."
+      }
+    },
+    {
+      "id": "10",
+      "question": {
+        "ru": "Какие технические требования для обучения?",
+        "en": "What are the technical requirements for learning?",
+        "tj": "Талаботи техникӣ барои омӯзиш кадомҳоянд?"
+      },
+      "answer": {
+        "ru": "Для комфортного обучения необходим компьютер или планшет, стабильное интернет-соединение и современный браузер.",
+        "en": "You’ll need a computer or tablet, stable internet, and a modern browser for comfortable learning.",
+        "tj": "Барои омӯзиши бароҳат, компютер ё планшет, интернети устувор ва браузери муосир лозим аст."
+      }
+    },
+    {
+      "id": "11",
+      "question": {
+        "ru": "Можно ли учиться с мобильного устройства?",
+        "en": "Can I study from a mobile device?",
+        "tj": "Оё ман метавонам аз телефон омӯзам?"
+      },
+      "answer": {
+        "ru": "Да, наша платформа полностью адаптирована для мобильных устройств. Вы можете учиться с телефона или планшета.",
+        "en": "Yes, our platform is fully adapted for mobile devices. You can learn from your phone or tablet.",
+        "tj": "Бале, платформаи мо пурра барои дастгоҳҳои мобилӣ мутобиқ шудааст. Шумо метавонед аз телефон ё планшет омӯзед."
+      }
+    },
+    {
+      "id": "12",
+      "question": {
+        "ru": "Что делать, если возникли технические проблемы?",
+        "en": "What should I do if I have technical issues?",
+        "tj": "Агар мушкилоти техникӣ ба вуҷуд ояд, чӣ кор кунам?"
+      },
+      "answer": {
+        "ru": "Свяжитесь с нашей службой поддержки через форму обратной связи или напишите на info@educenter.com. Мы поможем решить любые технические вопросы.",
+        "en": "Contact our support team via feedback form or email at info@educenter.com. We’ll help resolve any technical issues.",
+        "tj": "Бо гурӯҳи дастгирии мо тавассути шакли бозгашт ё тавассути почтаи info@educenter.com тамос гиред. Мо ба шумо дар ҳал кардани ҳама гуна мушкилоти техникӣ кӯмак мекунем."
+      }
+    }
+  ]
+}
